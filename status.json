@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-02T14:01:56.641059+00:00",
+  "last_updated": "2026-12-03T16:45:49.311458+00:00",
   "total_products": 30,
   "products": [
+    {
+      "name": "Overlord Owners Group 1",
+      "handle": "overlord-owners-group-1",
+      "status": "unknown \u2013 check page manually",
+      "url": "https://sangininstruments.com/products/overlord-owners-group-1"
+    },
+    {
+      "name": "Merlin Owners Group",
+      "handle": "merlin-owners-group",
+      "status": "unknown \u2013 check page manually",
+      "url": "https://sangininstruments.com/products/merlin-owners-group"
+    },
+    {
+      "name": "Hunterseven Foundation",
+      "handle": "hunterseven-foundation",
+      "status": "unknown \u2013 check page manually",
+      "url": "https://sangininstruments.com/products/hunterseven-foundation"
+    },
     {
       "name": "Overlord Zas Otan Strap",
       "handle": "overlord-zas-otan-strap",
@@ -163,24 +181,6 @@
       "handle": "kinetic-ii-ti",
       "status": "sold out",
       "url": "https://sangininstruments.com/products/kinetic-ii-ti"
-    },
-    {
-      "name": "Watch Roll Owners Group",
-      "handle": "watch-roll-owners-group",
-      "status": "unknown \u2013 check page manually",
-      "url": "https://sangininstruments.com/products/watch-roll-owners-group"
-    },
-    {
-      "name": "Navigator Compass Plankowner",
-      "handle": "navigator-compass-plankowner",
-      "status": "unknown \u2013 check page manually",
-      "url": "https://sangininstruments.com/products/navigator-compass-plankowner"
-    },
-    {
-      "name": "Watch Roll Plankowner",
-      "handle": "watch-roll-plankowner",
-      "status": "unknown \u2013 check page manually",
-      "url": "https://sangininstruments.com/products/watch-roll-plankowner"
     }
   ]
 }
