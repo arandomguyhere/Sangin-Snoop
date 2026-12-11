@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-10T07:48:56.262102+00:00",
+  "last_updated": "2026-12-11T01:06:55.704029+00:00",
   "total_products": 30,
   "products": [
+    {
+      "name": "Spiritus Titan Vip",
+      "handle": "spiritus-titan-vip",
+      "status": "unknown \u2013 check page manually",
+      "url": "https://sangininstruments.com/products/spiritus-titan-vip"
+    },
     {
       "name": "Overlord Owners Group 1",
       "handle": "overlord-owners-group-1",
@@ -175,12 +181,6 @@
       "handle": "courier-watch-roll",
       "status": "sold out",
       "url": "https://sangininstruments.com/products/courier-watch-roll"
-    },
-    {
-      "name": "Kinetic Ii Ti",
-      "handle": "kinetic-ii-ti",
-      "status": "sold out",
-      "url": "https://sangininstruments.com/products/kinetic-ii-ti"
     }
   ]
 }
